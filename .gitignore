@@ -1,0 +1,11 @@
+# Virtual Environment
+venv/
+*.pyc
+__pycache__/
+
+# Environment variables
+.env
+
+# IDE / Editor specific
+.idea/
+.vscode/
